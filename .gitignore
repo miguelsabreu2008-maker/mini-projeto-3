@@ -1,0 +1,5 @@
+financas
+financas.exe
+*.o
+dados/*.csv
+dados/*.tmp
