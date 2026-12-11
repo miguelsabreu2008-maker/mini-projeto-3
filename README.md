@@ -274,7 +274,7 @@ comando ou biblioteca para consumo por outra linguagem, sem reescrever a lógica
 
 ## Vídeo de apresentação
 
-`<inserir aqui o link do vídeo>`
+`https://youtu.be/w2viz0c7i18`
 
 Roteiro abordado no vídeo: ideia e motivação; finalidade e funcionalidades;
 demonstração prática com cadastro, filtro e resumo; diferenciais e possibilidades de
